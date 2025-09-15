@@ -1,0 +1,11 @@
+tkinter
+cryptography>=3.4.8
+reportlab>=3.6.0
+psutil>=5.8.0
+hashlib
+json
+datetime
+os
+platform
+subprocess
+threading
